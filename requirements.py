@@ -1,0 +1,10 @@
+torch>=1.9.0
+numpy>=1.21.0
+matplotlib>=3.5.0
+pandas>=1.3.0
+statsmodels>=0.13.0
+scikit-learn>=1.0.0
+tqdm>=4.62.0
+PyYAML>=6.0
+seaborn>=0.11.0
+prophet>=1.1.0

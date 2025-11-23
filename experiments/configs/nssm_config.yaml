@@ -1,0 +1,28 @@
+# Neural State Space Model Configuration
+
+data:
+  dataset: "sunspots"  # Options: "sunspots", "synthetic"
+  sequence_length: 100
+  prediction_horizon: 20
+  batch_size: 32
+  train_ratio: 0.7
+  val_ratio: 0.15
+  normalize: true
+
+model:
+  state_dim: 20
+  observation_dim: 1
+  hidden_dim: 128
+  num_layers: 3
+  dropout: 0.2
+
+training:
+  num_epochs: 200
+  learning_rate: 0.001
+  patience: 20
+  weight_decay: 0.0001
+
+evaluation:
+  metrics: ["MSE", "RMSE", "MAE", "MAPE", "R2"]
+  save_predictions: true
+  plot_results: true

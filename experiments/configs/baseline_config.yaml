@@ -1,0 +1,18 @@
+# Baseline Models Configuration
+
+lstm:
+  hidden_dim: 128
+  num_layers: 2
+  dropout: 0.2
+  learning_rate: 0.001
+
+prophet:
+  seasonality_mode: "additive"
+  yearly_seasonality: true
+  weekly_seasonality: false
+  daily_seasonality: false
+
+training:
+  num_epochs: 150
+  batch_size: 32
+  early_stopping_patience: 15
